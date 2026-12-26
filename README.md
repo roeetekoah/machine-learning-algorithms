@@ -2,14 +2,17 @@
 
 How well can a collection of straight cuts approximate a circle? When does a gradient step take you straight past the minimum? I implemented these experiments in NumPy as part of my machine learning coursework at the Hebrew University of Jerusalem.
 
+[Model selection](model_selection/) adds polynomial fits, classifier boundaries and regularization paths.
+
 ## Run the experiments
 
-Use Python 3.10 or newer. Both experiments generate their own inputs.
+Use Python 3.10 or newer. Boosting and descent generate their own inputs.
 
 ```sh
 python -m pip install -r requirements.txt
 python -m adaboost
 python -m gradient_descent
+python -m model_selection examples.json
 python -m unittest discover -s tests -v
 ```
 
